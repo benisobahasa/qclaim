@@ -1,0 +1,10 @@
+{
+  "claims": [
+    {"id": "t1", "ref": "o1", "type": "state_normalization",
+     "text": "The state is normalized.",
+     "data": {"state": {"0": "1/sqrt(2)", "1": "1/sqrt(2)"}, "normalized": true}},
+    {"id": "t2", "ref": "o2", "type": "born_probability",
+     "text": "The chance of 0 is about 0.71 (the amplitude, mistaken for a probability).",
+     "data": {"state": {"0": "1/sqrt(2)", "1": "1/sqrt(2)"}, "outcome": "0", "probability": "1/sqrt(2)"}}
+  ]
+}

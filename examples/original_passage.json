@@ -1,0 +1,14 @@
+{
+  "claims": [
+    {"id": "o1", "type": "state_normalization",
+     "text": "The state (|0> + |1>)/sqrt(2) is normalized.",
+     "data": {"state": {"0": "1/sqrt(2)", "1": "1/sqrt(2)"}, "normalized": true}},
+    {"id": "o2", "type": "born_probability",
+     "text": "Measuring it gives 0 with probability 1/2.",
+     "data": {"state": {"0": "1/sqrt(2)", "1": "1/sqrt(2)"}, "outcome": "0", "probability": "1/2"}},
+    {"id": "o3", "type": "gate_action",
+     "text": "A Hadamard gate turns |0> into this state.",
+     "data": {"circuit": {"qubits": 1, "gates": [["h", 0]]}, "input": "|0>",
+              "output": {"0": "1/sqrt(2)", "1": "1/sqrt(2)"}}}
+  ]
+}

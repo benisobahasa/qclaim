@@ -1,0 +1,10 @@
+{
+  "claims": [
+    {"id": "t1", "ref": "o1", "type": "state_normalization",
+     "data": {"state": {"0": "1/sqrt(2)", "1": "1/sqrt(2)"}, "normalized": true}},
+    {"id": "t2", "ref": "o2", "type": "born_probability",
+     "data": {"state": {"0": "1/sqrt(2)", "1": "1/sqrt(2)"}, "outcome": "0", "probability": "0.5"}},
+    {"id": "t3", "ref": "o3", "type": "gate_action",
+     "data": {"circuit": {"qubits": 1, "gates": [["h", 0]]}, "input": "|0>", "output": "|+>"}}
+  ]
+}
